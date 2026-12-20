@@ -58,6 +58,7 @@ section {
 }
 
 section p { max-width: 36rem; }
+section p + p { margin-top: 0.75rem; }
 article + article { margin-top: 1.5rem; }
 article p { color: var(--muted); }
 a { color: var(--accent); }
