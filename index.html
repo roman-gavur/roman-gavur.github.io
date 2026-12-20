@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roman Gavur: mathematics and physics</title>
+  <meta name="description" content="Roman Gavur, a final-year student at a physics and mathematics lyceum in Lviv, Ukraine.">
+  <meta property="og:title" content="Roman Gavur">
+  <meta property="og:description" content="Final-year lyceum student in Lviv, Ukraine. Mathematics and physics.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Roman Gavur</h1>
+        <p class="lead">Final-year lyceum student in Lviv, Ukraine. Mathematics and physics.</p>
+      </div>
+      <!-- Poincar&eacute; disk: the arcs are straight lines of hyperbolic geometry -->
+      <svg class="disk" viewBox="-104 -104 208 208" role="img" aria-label="Straight lines of hyperbolic geometry in the Poincaré disk">
+        <defs>
+          <clipPath id="inside"><circle r="100"/></clipPath>
+          <g id="big"><circle cx="125" r="75"/><circle cx="-125" r="75"/><circle cy="125" r="75"/><circle cy="-125" r="75"/></g>
+          <g id="small"><circle cx="104" r="28.57"/><circle cx="-104" r="28.57"/><circle cy="104" r="28.57"/><circle cy="-104" r="28.57"/></g>
+        </defs>
+        <g clip-path="url(#inside)">
+          <use href="#big"/><use href="#big" transform="rotate(45)"/>
+          <use href="#small"/><use href="#small" transform="rotate(22.5)"/>
+          <use href="#small" transform="rotate(45)"/><use href="#small" transform="rotate(67.5)"/>
+        </g>
+        <circle class="edge" r="100"/>
+      </svg>
+    </header>
+
+    <section>
+      <h2>About me</h2>
+      <div>
+        <p>I am finishing lyceum, where I specialise in mathematics and physics. Mathematics is what I enjoy most: I have written papers for the Junior Academy of Sciences of Ukraine and in my school's math club. In my free time I play volleyball, and I have tried playing the guitar.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research</h2>
+      <div>
+        <article>
+          <h3>Applying hyperbolic geometry to knowledge graphs</h3>
+          <p>Paper for the Junior Academy of Sciences of Ukraine, 2025/26. Mathematics division, applied mathematics section. Topics include the Poincar&eacute; model and hyperbolic embeddings.</p>
+        </article>
+        <article>
+          <h3>The Chinese remainder theorem</h3>
+          <p>School paper written in the lyceum's math club.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Student parliament</h2>
+      <div>
+        <p>I was responsible for education. We ran several general-knowledge quizzes that helped students learn something new.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div>
+        <p>Physics and Mathematics Scientific Lyceum of the Lviv City Council at the Ivan Franko National University of Lviv</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Summer school</h2>
+      <div>
+        <p>AwesomeMath Summer Program, 2025. An international online program in advanced mathematics, taught in English.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <div>
+        <p>Ukrainian (native), English (approximately B2&ndash;C1), German (approximately A2)</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
